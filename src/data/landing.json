@@ -1,0 +1,48 @@
+{
+  "banner": {
+    "title": "Aman Academy",
+    "subtitle": "Learn React with Simple Videos",
+    "button": "Start Learning Now",
+    "bgColor": "#e6f7ff"
+  },
+
+  "features": [
+    {
+      "icon": "🚀",
+      "title": "Fast Learning",
+      "desc": "Learn React in simplest way"
+    },
+    {
+      "icon": "💼",
+      "title": "Job Ready",
+      "desc": "Interview + Resume Support"
+    },
+    {
+      "icon": "🎯",
+      "title": "Real Projects",
+      "desc": "Understand with practical examples"
+    }
+  ],
+
+  "pricing": [
+    {
+      "plan": "Basic",
+      "price": "₹499",
+      "desc": "Access recorded classes"
+    },
+    {
+      "plan": "Advanced",
+      "price": "₹999",
+      "desc": "Live + Recorded + Projects"
+    },
+    {
+      "plan": "Advanced",
+      "price": "₹1000",
+      "desc": "Live + Recorded + Projects"
+    }
+  ],
+
+  "footer": {
+    "text": "© 2025 Aman Academy. All Rights Reserved."
+  }
+}

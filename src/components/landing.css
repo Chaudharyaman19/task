@@ -1,0 +1,58 @@
+/* Banner Section */
+.banner {
+  padding: 40px;
+  text-align: center;
+}
+
+.banner button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Features Section */
+.features {
+  padding: 40px;
+}
+
+.feature-list {
+  display: flex;
+  gap: 20px;
+}
+
+.feature-card {
+  border: 1px solid #ddd;
+  width: 200px;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.feature-icon {
+  font-size: 36px;
+}
+
+/* Pricing Section */
+.pricing {
+  background: #f1f1f1;
+  padding: 40px;
+}
+
+.pricing-list {
+  display: flex;
+  gap: 20px;
+}
+
+.pricing-card {
+  border: 1px solid gray;
+  width: 200px;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Footer */
+.footer {
+  padding: 20px;
+  text-align: center;
+}

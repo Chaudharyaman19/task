@@ -1,0 +1,12 @@
+[
+  { "label": "Full Name", "type": "text", "name": "fullname" },
+  { "label": "Email", "type": "email", "name": "email" },
+  { "label": "Mobile Number", "type": "number", "name": "mobile" },
+  { "label": "Password", "type": "password", "name": "password" },
+  {
+    "label": "Gender",
+    "type": "select",
+    "name": "gender",
+    "options": ["Male", "Female", "Other"]
+  }
+]
